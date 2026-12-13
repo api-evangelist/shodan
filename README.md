@@ -72,7 +72,7 @@ Shodan is the world's first search engine for Internet-connected devices. It con
 
 Everything profiled for Shodan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shodan/](https://apis.io/providers/shodan/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (27)
 
 - [Shodan Account API](https://apis.io/apis/shodan/shodan-account-api/) — Account, profile, and API plan information.
 - [Shodan Bulk Data API](https://apis.io/apis/shodan/shodan-bulk-data-api/) — Enterprise bulk data exports.
@@ -89,6 +89,18 @@ Everything profiled for Shodan is published on APIs.io rather than in this repos
 - [Shodan Streaming API](https://apis.io/apis/shodan/shodan-streaming-api/) — The Streaming API from Shodan — 5 operation(s) for streaming.
 - [Shodan Trends API](https://apis.io/apis/shodan/shodan-trends-api/) — The Trends API from Shodan — 1 operation(s) for trends.
 - [Shodan Utility API](https://apis.io/apis/shodan/shodan-utility-api/) — Helper endpoints for HTTP headers and IP detection.
+- [Shodan Account Methods API](https://apis.io/apis/shodan/shodan-account-methods-api/) — The Account Methods API from Shodan, for account methods.
+- [Shodan API Status Methods API](https://apis.io/apis/shodan/shodan-api-status-methods-api/) — The API Status Methods API from Shodan, for api status methods.
+- [Shodan Bulk Data (Enterprise) API](https://apis.io/apis/shodan/shodan-bulk-data-enterprise-api/) — The Bulk Data (Enterprise) API from Shodan, for bulk data (enterprise).
+- [Shodan Directory Methods API](https://apis.io/apis/shodan/shodan-directory-methods-api/) — The Directory Methods API from Shodan, for directory methods.
+- [Shodan DNS Methods API](https://apis.io/apis/shodan/shodan-dns-methods-api/) — The DNS Methods API from Shodan, for dns methods.
+- [Shodan Manage Organization (Enterprise) API](https://apis.io/apis/shodan/shodan-manage-organization-enterprise-api/) — The Manage Organization (Enterprise) API from Shodan, for manage organization (enterprise).
+- [Shodan Utility Methods API](https://apis.io/apis/shodan/shodan-utility-methods-api/) — The Utility Methods API from Shodan, for utility methods.
+- [Shodan If you have the name of a specific software product and want to check if there are any Common Platform Enumeration (CPE) entries that have vulnerabilities (CVE) attached and are related to your product, then this endpoint is just for you. API](https://apis.io/apis/shodan/shodan-if-you-have-the-name-of-a-specific-software-product-and-want-to-check-if-there-are-any-common-platform-enumeration-cpe-entries-that-have-vulnerabilities-cve-attached-and-are-related-to-your-product-then-this-endpoint-is-just-for-you-api/) — The If you have the name of a specific software product and want to check if there are any Common Platform Enumeration (CPE) entries that have…
+- [Shodan This endpoint delivers detailed information on a particular CVE when you provide its unique CVE ID. API](https://apis.io/apis/shodan/shodan-this-endpoint-delivers-detailed-information-on-a-particular-cve-when-you-provide-its-unique-cve-id-api/) — The This endpoint delivers detailed information on a particular CVE when you provide its unique CVE ID. API from Shodan, for this endpoint delivers detailed…
+- [Shodan This endpoint delivers detailed information on a particular EUVD when you provide its unique EUVD ID. API](https://apis.io/apis/shodan/shodan-this-endpoint-delivers-detailed-information-on-a-particular-euvd-when-you-provide-its-unique-euvd-id-api/) — The This endpoint delivers detailed information on a particular EUVD when you provide its unique EUVD ID. API from Shodan, for this endpoint delivers…
+- [Shodan This endpoint delivers detailed information on a particular GHSA when you provide its unique GHSA ID. API](https://apis.io/apis/shodan/shodan-this-endpoint-delivers-detailed-information-on-a-particular-ghsa-when-you-provide-its-unique-ghsa-id-api/) — The This endpoint delivers detailed information on a particular GHSA when you provide its unique GHSA ID. API from Shodan, for this endpoint delivers…
+- [Shodan This endpoint is tailored for searches based on product name or specific CPE23, allowing you to retrieve relevant CVE information. API](https://apis.io/apis/shodan/shodan-this-endpoint-is-tailored-for-searches-based-on-product-name-or-specific-cpe23-allowing-you-to-retrieve-relevant-cve-information-api/) — The This endpoint is tailored for searches based on product name or specific CPE23, allowing you to retrieve relevant CVE information. API from Shodan, for…
 
 ### Published properties
 
@@ -114,11 +126,12 @@ Multi-step workflows that chain operations into a business task.
 - [Shodan Submit On-Demand Scan and Poll](https://apis.io/arazzos/shodan/shodan-submit-scan-and-poll-workflow/)
 - [Shodan Historical Trends vs Live Exposure](https://apis.io/arazzos/shodan/shodan-trends-vs-live-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Shodan Streaming API](https://apis.io/asyncapis/shodan/shodan-stream-asyncapi/)
+- [Shodan Webhooks](https://apis.io/asyncapis/shodan/shodan-webhooks/)
 
 #### Event channels (5)
 
@@ -215,6 +228,27 @@ Postman and Open Collection request collections.
 - [Shodan Streaming API](https://apis.io/collections/shodan/postman-shodan-stream/)
 - [Shodan Trends API](https://apis.io/collections/shodan/postman-shodan-trends/)
 
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Shodan Account Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-account-api-phrasing-overlay/)
+- [Shodan Bulk Data Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-bulk-data-api-phrasing-overlay/)
+- [Shodan Cpe Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-cpe-api-phrasing-overlay/)
+- [Shodan Cve Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-cve-api-phrasing-overlay/)
+- [Shodan Directory Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-directory-api-phrasing-overlay/)
+- [Shodan Dns Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-dns-api-phrasing-overlay/)
+- [Shodan Internetdb Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-internetdb-api-phrasing-overlay/)
+- [Shodan Network Alerts Api Certification Overlay](https://apis.io/overlays/shodan/shodan-network-alerts-api-certification-overlay/)
+- [Shodan Network Alerts Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-network-alerts-api-phrasing-overlay/)
+- [Shodan Notifiers Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-notifiers-api-phrasing-overlay/)
+- [Shodan On Demand Scanning Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-on-demand-scanning-api-phrasing-overlay/)
+- [Shodan Organization Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-organization-api-phrasing-overlay/)
+- [Shodan Search Methods Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-search-methods-api-phrasing-overlay/)
+- [Shodan Streaming Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-streaming-api-phrasing-overlay/)
+- [Shodan Trends Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-trends-api-phrasing-overlay/)
+- [Shodan Utility Api Phrasing Overlay](https://apis.io/overlays/shodan/shodan-utility-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -230,11 +264,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Shodan Authentication](https://apis.io/security/shodan/shodan-authentication/)
 - [Shodan Domain Security](https://apis.io/security/shodan/shodan-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Shodan Plans Pricing](https://apis.io/plans/shodan/shodan-plans-pricing/)
+- [Shodan Price Estimates](https://apis.io/plans/shodan/shodan-price-estimates/)
 
 #### Rate limits (1)
 
@@ -258,25 +293,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://developer.shodan.io/api)
 - [Pricing](https://account.shodan.io/billing)
 - [Blog](https://blog.shodan.io/)
-- [Terms of service](https://www.shodan.io/legal/tos)
-- [Privacy policy](https://www.shodan.io/legal/privacy)
 - [GitHub](https://github.com/achillean)
 - [Status](https://status.shodan.io/)
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 73.7 |
+| Contract quality | 75.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 85.7 |
-| Access clarity | 25.0 |
+| Access clarity | 51.1 |
 
-**Agent readiness 22.8** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -289,7 +322,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -301,8 +334,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shodan/](https://apis.io/providers/shodan/).
 
